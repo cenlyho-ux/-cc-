@@ -1,0 +1,5 @@
+{
+  "name": "计算器",
+  "description": "A calculator that automatically evaluates expressions as you type, featuring a mobile keyboard-like interface.",
+  "requestFramePermissions": []
+}
